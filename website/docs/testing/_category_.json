@@ -1,0 +1,10 @@
+{
+  "label": "Testing",
+  "position": 10,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Testing strategy (unit, integration, E2E, load, chaos, security) and performance benchmarks."
+  }
+}

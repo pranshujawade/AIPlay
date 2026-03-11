@@ -1,0 +1,10 @@
+{
+  "label": "Arabic-Specific",
+  "position": 9,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Arabic NLP pipeline design and RTL/localization strategy for the Arabic-first platform."
+  }
+}

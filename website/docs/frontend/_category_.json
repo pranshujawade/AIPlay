@@ -1,0 +1,10 @@
+{
+  "label": "Frontend",
+  "position": 8,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Web console design and embeddable agent widget architecture."
+  }
+}

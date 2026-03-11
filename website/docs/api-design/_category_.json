@@ -1,0 +1,10 @@
+{
+  "label": "API Design",
+  "position": 6,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "API design guidelines, complete endpoint specification, WebSocket protocol design, and SDK generation strategy."
+  }
+}

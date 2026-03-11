@@ -1,0 +1,10 @@
+{
+  "label": "Architecture Decision Records",
+  "position": 4,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "12 Architecture Decision Records documenting key technical decisions with context, options evaluated, and rationale."
+  }
+}

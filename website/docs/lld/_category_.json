@@ -1,0 +1,10 @@
+{
+  "label": "Low-Level Design",
+  "position": 5,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Detailed low-level designs for every platform service including schemas, algorithms, API contracts, and data flows."
+  }
+}

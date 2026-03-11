@@ -1,0 +1,10 @@
+{
+  "label": "Whitepaper",
+  "position": 1,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Founding vision, competitive analysis, and feature parity assessment for the Sawt AI platform."
+  }
+}

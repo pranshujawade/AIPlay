@@ -1,0 +1,10 @@
+{
+  "label": "Delivery",
+  "position": 11,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "Phase 1 execution plan, team structure, and risk register."
+  }
+}

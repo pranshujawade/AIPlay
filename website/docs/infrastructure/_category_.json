@@ -1,0 +1,10 @@
+{
+  "label": "Infrastructure",
+  "position": 7,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "description": "GPU serving, CI/CD pipelines, observability, and disaster recovery plans."
+  }
+}

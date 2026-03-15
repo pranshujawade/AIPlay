@@ -1,0 +1,8 @@
+{
+  "label": "OpenClaw Integration",
+  "position": 12,
+  "link": {
+    "type": "generated-index",
+    "description": "Integration strategy, architecture, implementation, and security for the Sawt AI + OpenClaw integration."
+  }
+}

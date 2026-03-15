@@ -19,6 +19,7 @@ This repository contains the complete enterprise documentation suite for buildin
 | 9 | `08-arabic-specific/` | NLP Pipeline, RTL & Localization | Arabic language-specific engineering |
 | 10 | `09-testing/` | Testing Strategy, Performance Benchmarks | Quality assurance approach |
 | 11 | `10-delivery/` | Execution Plan, Team Structure, Risk Register | How we ship |
+| 12 | `11-openclaw-integration/` | Strategy, HLD, LLD, Security Threat Model | OpenClaw integration & distribution strategy |
 
 ---
 
@@ -93,6 +94,12 @@ This repository contains the complete enterprise documentation suite for buildin
 - [Phase 1 Execution Plan](10-delivery/phase1-execution-plan.md) - MVP scope, task breakdown
 - [Team Structure](10-delivery/team-structure.md) - Roles, responsibilities, hiring
 - [Risk Register](10-delivery/risk-register.md) - Technical risks, mitigations
+
+#### 11 - OpenClaw Integration
+- [Integration Strategy & Approaches](11-openclaw-integration/integration-strategy-approaches.md) - 5 approaches evaluated, build-vs-buy, phased recommendation
+- [OpenClaw Integration HLD](11-openclaw-integration/openclaw-integration-hld.md) - C4 diagrams, component mapping, data flows, network architecture
+- [OpenClaw Integration LLD](11-openclaw-integration/openclaw-integration-lld.md) - API contracts, skill implementation, hooks, voice call config, testing
+- [OpenClaw Security & Threat Model](11-openclaw-integration/openclaw-security-threat-model.md) - STRIDE analysis, credential management, hardening, compliance
 
 ---
 

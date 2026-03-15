@@ -2294,6 +2294,8 @@ flowchart LR
 - [API Design](../03-api/api-design.md)
 - [Data Architecture](../02-architecture/data-architecture.md)
 - [Infrastructure Architecture](../02-architecture/infrastructure-architecture.md)
+- [OpenClaw Security & Threat Model](../11-openclaw-integration/openclaw-security-threat-model.md) - STRIDE analysis for OpenClaw integration attack surface
+- [OpenClaw Integration HLD](../11-openclaw-integration/openclaw-integration-hld.md) - Architecture and data flow for OpenClaw integration
 - [Privacy Policy](../../legal/privacy-policy.md)
 - [Terms of Service](../../legal/terms-of-service.md)
 - [DPA Template](../../legal/dpa-template.md)

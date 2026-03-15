@@ -1333,6 +1333,8 @@ flowchart TB
 | ADR-004 | Database Strategy | `/docs/03-adr/ADR-004-database-strategy.md` |
 | Security HLD | Security Architecture | `/docs/02-architecture/security-hld.md` |
 | API Design | API Standards | `/docs/04-api/api-design-guide.md` |
+| OpenClaw Integration HLD | OpenClaw architecture, data flows | `/docs/11-openclaw-integration/openclaw-integration-hld.md` |
+| OpenClaw Integration Strategy | Approach evaluation, phased plan | `/docs/11-openclaw-integration/integration-strategy-approaches.md` |
 
 ### 13.2 Glossary
 
